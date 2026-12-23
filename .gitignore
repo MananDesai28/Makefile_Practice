@@ -1,0 +1,10 @@
+# Compiled object files
+*.o
+
+# Build output folders (ignores all files inside bin/ and obj/ across TASK 8 and subprojects)
+bin/
+obj/
+
+# Empty lib folders if unused, or specific libraries
+*.a
+*.so
